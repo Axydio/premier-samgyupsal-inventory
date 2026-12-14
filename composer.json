@@ -1,0 +1,13 @@
+{
+  "name": "premier-samgyupsal/inventory",
+  "description": "Premier Samgyupsal Inventory Management and Stock Alert System (PHP 8.3 + PostgreSQL)",
+  "type": "project",
+  "license": "proprietary",
+  "require": { "php": "^8.3", "ext-pdo": "*", "ext-pdo_pgsql": "*", "ext-mbstring": "*", "ext-json": "*" },
+  "autoload": { "psr-4": { "App\\": "app/" } },
+  "scripts": {
+    "migrate": "php scripts/migrate.php",
+    "serve": "php -S localhost:8080 -t public public/router.php",
+    "test": "python3 tests/api_test.py"
+  }
+}
