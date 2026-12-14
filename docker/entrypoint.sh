@@ -1,4 +1,3 @@
-
 #!/bin/sh
 # Start the application using Railway's assigned port.
 set -e
